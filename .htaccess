@@ -1,0 +1,48 @@
+# Activation du module rewrite
+RewriteEngine On
+
+# Réécriture des URLs
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php [QSA,L]
+
+# Activer les options
+Options -Indexes
+Options +FollowSymLinks
+
+
+
+# Allow video files to be served
+AddType video/mp4 .mp4 .m4v
+AddType video/webm .webm
+AddType video/ogg .ogv .ogg
+
+# Enable CORS for video files
+<IfModule mod_headers.c>
+    Header set Access-Control-Allow-Origin "*"
+    Header set Access-Control-Allow-Methods "GET, POST, OPTIONS"
+    Header set Access-Control-Allow-Headers "Range, Content-Type"
+</IfModule>
+
+# Enable byte-range requests for video streaming
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteCond %{HTTP:Range} !^$
+    RewriteCond %{REQUEST_FILENAME} -f
+    RewriteRule ^(.*)$ - [E=HTTP_RANGE:%{HTTP:Range},L]
+</IfModule>
+
+# Set correct MIME types
+<IfModule mod_mime.c>
+    AddType video/mp4 mp4 m4v
+    AddType video/webm webm
+    AddType video/ogg ogv ogg
+</IfModule>
+
+
+
+php_value upload_max_filesize 500M
+php_value post_max_size 500M
+php_value max_execution_time 600
+php_value max_input_time 600
+php_value memory_limit 1G

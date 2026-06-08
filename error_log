@@ -1,0 +1,347 @@
+[18-Dec-2025 16:28:30 Europe/Paris] === ACTION DÉTECTÉE: AJOUTER ARTICLE ===
+[18-Dec-2025 16:28:30 Europe/Paris] === DONNÉES DU FORMULAIRE ===
+[18-Dec-2025 16:28:30 Europe/Paris] Action: ajouter
+[18-Dec-2025 16:28:30 Europe/Paris] Action Type: soumettre
+[18-Dec-2025 16:28:30 Europe/Paris] Titre: La Suisse dit NON à Palantir : la Souveraineté Numérique prime sur la performance militaire
+[18-Dec-2025 16:28:30 Europe/Paris] Description: Pourquoi la Suisse a refusé le logiciel Palantir ? L'un des pays les plus exigeants en matière de sécurité numérique a dit non à l'entreprise de Data Analytics ultra-secrète.<br>
+[18-Dec-2025 16:28:30 Europe/Paris] Contenu (premiers 100 caractères): <div class="xdj266r x14z9mp xat24cr x1lziwak x1vvkbs x126k92a">
+<div dir="auto">&nbsp;</div>
+</div
+[18-Dec-2025 16:28:30 Europe/Paris] Catégorie ID: 1
+[18-Dec-2025 16:28:30 Europe/Paris] Date publication: 
+[18-Dec-2025 16:28:30 Europe/Paris] Heure publication: 
+[18-Dec-2025 16:28:30 Europe/Paris] Article ID: 0
+[18-Dec-2025 16:28:30 Europe/Paris] === VÉRIFICATION DE LA TABLE ARTICLES ===
+[18-Dec-2025 16:28:30 Europe/Paris] Colonnes disponibles: id, titre, description, contenu, categorie, id_redacteur, date_creation, date_publication_programmee, date_publication_reelle, statut, categorie_id, date_modification, valide, nb_vues, epingle, modifie_apres_rejet
+[18-Dec-2025 16:28:30 Europe/Paris] Mode: SOUMISSION IMMÉDIATE - Statut: en_attente, Date réelle: 2025-12-18 16:28:30
+[18-Dec-2025 16:28:30 Europe/Paris] === CRÉATION D'UN NOUVEL ARTICLE ===
+[18-Dec-2025 16:28:30 Europe/Paris] SQL d'insertion: INSERT INTO articles 
+                                (titre, description, contenu, categorie_id, id_redacteur, 
+                                 date_creation, date_modification,
+                                 date_publication_programmee, date_publication_reelle, statut, valide, epingle) 
+                                VALUES (?, ?, ?, ?, ?, NOW(), NOW(), ?, ?, ?, 'en_attente', 0)
+[18-Dec-2025 16:28:30 Europe/Paris] Params: Array
+(
+    [0] => La Suisse dit NON à Palantir : la Souveraineté Numérique prime sur la performance militaire
+    [1] => Pourquoi la Suisse a refusé le logiciel Palantir ? L'un des pays les plus exigeants en matière de sécurité numérique a dit non à l'entreprise de Data Analytics ultra-secrète.<br>
+    [2] => <div class="xdj266r x14z9mp xat24cr x1lziwak x1vvkbs x126k92a">
+<div dir="auto">&nbsp;</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto"><span class="html-span xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs x3nfvp2 x1j61x8r x1fcty0u xdj266r xat24cr xm2jcoa x1mpyi22 xxymvpz xlup9mm x1kky2od"><img class="xz74otr x15mokao x1ga7v0g x16uus16 xbiv7yw" src="https://z-p3-static.xx.fbcdn.net/images/emoji.php/v9/t51/1/16/1f449.png" alt="👉" width="16" height="16"></span> &Agrave; titre d'information : Palantir fait partie des outils d&rsquo;analyse de donn&eacute;es les plus puissants au monde. Utilis&eacute; par l&rsquo;arm&eacute;e am&eacute;ricaine, les services de renseignement et les forces de s&eacute;curit&eacute;, il est capable d&rsquo;exploiter des volumes massifs de donn&eacute;es pour pr&eacute;voir des menaces, analyser des comportements et guider des d&eacute;cisions strat&eacute;giques.</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">Depuis plusieurs ann&eacute;es, l&rsquo;entreprise cherche &agrave; s&rsquo;imposer sur le march&eacute; europ&eacute;en, et la Suisse faisait partie de ses cibles cl&eacute;s.</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">Mais apr&egrave;s une &eacute;valuation rigoureuse, les autorit&eacute;s suisses ont tranch&eacute; : refus.</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">La raison n&rsquo;est pas li&eacute;e aux performances du logiciel.</div>
+<div dir="auto">Le vrai enjeu, c&rsquo;est la ma&icirc;trise des donn&eacute;es.</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">Palantir &eacute;tant une soci&eacute;t&eacute; am&eacute;ricaine, elle reste soumise au droit des &Eacute;tats-Unis, qui peut, dans certaines situations, exiger l&rsquo;acc&egrave;s &agrave; des donn&eacute;es, m&ecirc;me lorsqu&rsquo;elles sont stock&eacute;es hors du territoire am&eacute;ricain.</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">Pour un pays neutre, tr&egrave;s attach&eacute; &agrave; la confidentialit&eacute; et &agrave; la souverainet&eacute; num&eacute;rique, c&rsquo;est une limite infranchissable.</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">Les risques soulev&eacute;s sont majeurs :</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">Atteinte &agrave; la souverainet&eacute; num&eacute;rique</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">D&eacute;pendance strat&eacute;gique &agrave; une technologie &eacute;trang&egrave;re</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">Manque de visibilit&eacute; sur l&rsquo;acc&egrave;s futur aux donn&eacute;es sensibles</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">M&ecirc;me une forte pression de lobbying n&rsquo;a pas invers&eacute; la d&eacute;cision.</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">Ce choix est loin d&rsquo;&ecirc;tre anodin.</div>
+<div dir="auto">La Suisse est reconnue comme l&rsquo;un des &Eacute;tats les plus exigeants d&rsquo;Europe en mati&egrave;re de s&eacute;curit&eacute; et de protection des donn&eacute;es.</div>
+<div dir="auto">Lorsqu&rsquo;elle dit non, le reste du continent observe attentivement.</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">D&rsquo;autant plus que Palantir, valoris&eacute;e &agrave; plusieurs dizaines de milliards de dollars, collabore d&eacute;j&agrave; avec plusieurs gouvernements europ&eacute;ens.</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">Au fond, cette d&eacute;cision va bien au-del&agrave; de Palantir.</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">Elle soul&egrave;ve une question essentielle :</div>
+<div dir="auto"><span class="html-span xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs x3nfvp2 x1j61x8r x1fcty0u xdj266r xat24cr xm2jcoa x1mpyi22 xxymvpz xlup9mm x1kky2od"><img class="xz74otr x15mokao x1ga7v0g x16uus16 xbiv7yw" src="https://z-p3-static.xx.fbcdn.net/images/emoji.php/v9/t51/1/16/1f449.png" alt="👉" width="16" height="16"></span> Qui doit r&eacute;ellement contr&ocirc;ler les donn&eacute;es les plus sensibles d&rsquo;un pays ?</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">Nous sommes <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/ghostroardigital?__cft__[0]=AZaiBkLGfs-rWg0CFe4J8RxPHwJHO-sc5ljl4-4nf9-wcLw-DJiDZpm3Zxs9-pj6qqUEw1bAaU9X9oTlUHlHMiDuL05cRUvVjWA5rPq0dM8vI7WQ5aJoHgBQFpn8f4YFQ6pALBD3tfyRZw-rQY02p_fXooOM7C-qt3U2ijzT4c1jhkfzrhroPznlKS4ky5Y9CnQ&amp;__tn__=-]K-R"><span class="xt0psk2"><span class="xjp7ctv">Ghostroar</span></span></a></span> Digital et nous pouvons vous accompagner dans la digitalisation de votre entreprise et am&eacute;liorer votre compr&eacute;hension du monde technologique.</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto"><span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/souverainet%C3%A9num%C3%A9rique?__eep__=6&amp;__cft__[0]=AZaiBkLGfs-rWg0CFe4J8RxPHwJHO-sc5ljl4-4nf9-wcLw-DJiDZpm3Zxs9-pj6qqUEw1bAaU9X9oTlUHlHMiDuL05cRUvVjWA5rPq0dM8vI7WQ5aJoHgBQFpn8f4YFQ6pALBD3tfyRZw-rQY02p_fXooOM7C-qt3U2ijzT4c1jhkfzrhroPznlKS4ky5Y9CnQ&amp;__tn__=*NK-R">#Souverainet&eacute;Num&eacute;rique</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/cybers%C3%A9curit%C3%A9?__eep__=6&amp;__cft__[0]=AZaiBkLGfs-rWg0CFe4J8RxPHwJHO-sc5ljl4-4nf9-wcLw-DJiDZpm3Zxs9-pj6qqUEw1bAaU9X9oTlUHlHMiDuL05cRUvVjWA5rPq0dM8vI7WQ5aJoHgBQFpn8f4YFQ6pALBD3tfyRZw-rQY02p_fXooOM7C-qt3U2ijzT4c1jhkfzrhroPznlKS4ky5Y9CnQ&amp;__tn__=*NK-R">#Cybers&eacute;curit&eacute;</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/protectiondesdonn%C3%A9es?__eep__=6&amp;__cft__[0]=AZaiBkLGfs-rWg0CFe4J8RxPHwJHO-sc5ljl4-4nf9-wcLw-DJiDZpm3Zxs9-pj6qqUEw1bAaU9X9oTlUHlHMiDuL05cRUvVjWA5rPq0dM8vI7WQ5aJoHgBQFpn8f4YFQ6pALBD3tfyRZw-rQY02p_fXooOM7C-qt3U2ijzT4c1jhkfzrhroPznlKS4ky5Y9CnQ&amp;__tn__=*NK-R">#ProtectionDesDonn&eacute;es</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/techetpolitique?__eep__=6&amp;__cft__[0]=AZaiBkLGfs-rWg0CFe4J8RxPHwJHO-sc5ljl4-4nf9-wcLw-DJiDZpm3Zxs9-pj6qqUEw1bAaU9X9oTlUHlHMiDuL05cRUvVjWA5rPq0dM8vI7WQ5aJoHgBQFpn8f4YFQ6pALBD3tfyRZw-rQY02p_fXooOM7C-qt3U2ijzT4c1jhkfzrhroPznlKS4ky5Y9CnQ&amp;__tn__=*NK-R">#TechEtPolitique</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/dataanalytics?__eep__=6&amp;__cft__[0]=AZaiBkLGfs-rWg0CFe4J8RxPHwJHO-sc5ljl4-4nf9-wcLw-DJiDZpm3Zxs9-pj6qqUEw1bAaU9X9oTlUHlHMiDuL05cRUvVjWA5rPq0dM8vI7WQ5aJoHgBQFpn8f4YFQ6pALBD3tfyRZw-rQY02p_fXooOM7C-qt3U2ijzT4c1jhkfzrhroPznlKS4ky5Y9CnQ&amp;__tn__=*NK-R">#DataAnalytics</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/gouvernancedesdonn%C3%A9es?__eep__=6&amp;__cft__[0]=AZaiBkLGfs-rWg0CFe4J8RxPHwJHO-sc5ljl4-4nf9-wcLw-DJiDZpm3Zxs9-pj6qqUEw1bAaU9X9oTlUHlHMiDuL05cRUvVjWA5rPq0dM8vI7WQ5aJoHgBQFpn8f4YFQ6pALBD3tfyRZw-rQY02p_fXooOM7C-qt3U2ijzT4c1jhkfzrhroPznlKS4ky5Y9CnQ&amp;__tn__=*NK-R">#GouvernanceDesDonn&eacute;es</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/europenum%C3%A9rique?__eep__=6&amp;__cft__[0]=AZaiBkLGfs-rWg0CFe4J8RxPHwJHO-sc5ljl4-4nf9-wcLw-DJiDZpm3Zxs9-pj6qqUEw1bAaU9X9oTlUHlHMiDuL05cRUvVjWA5rPq0dM8vI7WQ5aJoHgBQFpn8f4YFQ6pALBD3tfyRZw-rQY02p_fXooOM7C-qt3U2ijzT4c1jhkfzrhroPznlKS4ky5Y9CnQ&amp;__tn__=*NK-R">#EuropeNum&eacute;rique</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/businessintelligence?__eep__=6&amp;__cft__[0]=AZaiBkLGfs-rWg0CFe4J8RxPHwJHO-sc5ljl4-4nf9-wcLw-DJiDZpm3Zxs9-pj6qqUEw1bAaU9X9oTlUHlHMiDuL05cRUvVjWA5rPq0dM8vI7WQ5aJoHgBQFpn8f4YFQ6pALBD3tfyRZw-rQY02p_fXooOM7C-qt3U2ijzT4c1jhkfzrhroPznlKS4ky5Y9CnQ&amp;__tn__=*NK-R">#BusinessIntelligence</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/innovationresponsable?__eep__=6&amp;__cft__[0]=AZaiBkLGfs-rWg0CFe4J8RxPHwJHO-sc5ljl4-4nf9-wcLw-DJiDZpm3Zxs9-pj6qqUEw1bAaU9X9oTlUHlHMiDuL05cRUvVjWA5rPq0dM8vI7WQ5aJoHgBQFpn8f4YFQ6pALBD3tfyRZw-rQY02p_fXooOM7C-qt3U2ijzT4c1jhkfzrhroPznlKS4ky5Y9CnQ&amp;__tn__=*NK-R">#InnovationResponsable</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/strat%C3%A9giedigitale?__eep__=6&amp;__cft__[0]=AZaiBkLGfs-rWg0CFe4J8RxPHwJHO-sc5ljl4-4nf9-wcLw-DJiDZpm3Zxs9-pj6qqUEw1bAaU9X9oTlUHlHMiDuL05cRUvVjWA5rPq0dM8vI7WQ5aJoHgBQFpn8f4YFQ6pALBD3tfyRZw-rQY02p_fXooOM7C-qt3U2ijzT4c1jhkfzrhroPznlKS4ky5Y9CnQ&amp;__tn__=*NK-R">#Strat&eacute;gieDigitale</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/ghostroar?__eep__=6&amp;__cft__[0]=AZaiBkLGfs-rWg0CFe4J8RxPHwJHO-sc5ljl4-4nf9-wcLw-DJiDZpm3Zxs9-pj6qqUEw1bAaU9X9oTlUHlHMiDuL05cRUvVjWA5rPq0dM8vI7WQ5aJoHgBQFpn8f4YFQ6pALBD3tfyRZw-rQY02p_fXooOM7C-qt3U2ijzT4c1jhkfzrhroPznlKS4ky5Y9CnQ&amp;__tn__=*NK-R">#ghostroar</a></span></div>
+</div>
+    [3] => 1
+    [4] => 11
+    [5] => 
+    [6] => 2025-12-18 16:28:30
+    [7] => en_attente
+)
+
+[18-Dec-2025 16:28:30 Europe/Paris] SUCCÈS: Article créé avec ID: 4, Statut: en_attente, Date programmée: , Date réelle: 2025-12-18 16:28:30
+[18-Dec-2025 18:01:33 Europe/Paris] === ACTION DÉTECTÉE: AJOUTER ARTICLE ===
+[18-Dec-2025 18:01:33 Europe/Paris] === DONNÉES DU FORMULAIRE ===
+[18-Dec-2025 18:01:33 Europe/Paris] Action: ajouter
+[18-Dec-2025 18:01:33 Europe/Paris] Action Type: soumettre
+[18-Dec-2025 18:01:33 Europe/Paris] Titre: IL A CREE LE SITE WEB LE PLUS MOCHE D'INTERNET MAIS IL GENERE 700M $
+[18-Dec-2025 18:01:33 Europe/Paris] Description: L'histoire de Craigslist : Né d'un simple e-mail list, il génère aujourd'hui 700 millions de dollars par an sans design ni marketing. Craig Newmark a refusé une offre de 11 milliards, prouvant que la simplicité et la fonction priment sur l'obsession de la croissance.
+[18-Dec-2025 18:01:33 Europe/Paris] Contenu (premiers 100 caractères): <div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">Au milieu des ann&e
+[18-Dec-2025 18:01:33 Europe/Paris] Catégorie ID: 1
+[18-Dec-2025 18:01:33 Europe/Paris] Date publication: 
+[18-Dec-2025 18:01:33 Europe/Paris] Heure publication: 
+[18-Dec-2025 18:01:33 Europe/Paris] Article ID: 0
+[18-Dec-2025 18:01:33 Europe/Paris] === VÉRIFICATION DE LA TABLE ARTICLES ===
+[18-Dec-2025 18:01:33 Europe/Paris] Colonnes disponibles: id, titre, description, contenu, categorie, id_redacteur, date_creation, date_publication_programmee, date_publication_reelle, statut, categorie_id, date_modification, valide, nb_vues, epingle, modifie_apres_rejet
+[18-Dec-2025 18:01:33 Europe/Paris] Mode: SOUMISSION IMMÉDIATE - Statut: en_attente, Date réelle: 2025-12-18 18:01:33
+[18-Dec-2025 18:01:33 Europe/Paris] === CRÉATION D'UN NOUVEL ARTICLE ===
+[18-Dec-2025 18:01:33 Europe/Paris] SQL d'insertion: INSERT INTO articles 
+                                (titre, description, contenu, categorie_id, id_redacteur, 
+                                 date_creation, date_modification,
+                                 date_publication_programmee, date_publication_reelle, statut, valide, epingle) 
+                                VALUES (?, ?, ?, ?, ?, NOW(), NOW(), ?, ?, ?, 'en_attente', 0)
+[18-Dec-2025 18:01:33 Europe/Paris] Params: Array
+(
+    [0] => IL A CREE LE SITE WEB LE PLUS MOCHE D'INTERNET MAIS IL GENERE 700M $
+    [1] => L'histoire de Craigslist : Né d'un simple e-mail list, il génère aujourd'hui 700 millions de dollars par an sans design ni marketing. Craig Newmark a refusé une offre de 11 milliards, prouvant que la simplicité et la fonction priment sur l'obsession de la croissance.
+    [2] => <div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">Au milieu des ann&eacute;es 90, Craig Newmark ne cherche pas &agrave; b&acirc;tir un empire. Il est ing&eacute;nieur logiciel, et il s&rsquo;ennuie un peu &agrave; San Francisco.</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">Alors il cr&eacute;e une simple liste d&rsquo;e-mails pour pr&eacute;venir ses amis des &eacute;v&eacute;nements locaux.</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">Rien de plus.</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">Puis quelque chose d&rsquo;&eacute;trange se produit.</div>
+<div dir="auto">Les gens commencent &agrave; lui demander s&rsquo;ils peuvent poster autre chose.</div>
+<div dir="auto">Des offres d&rsquo;emploi.</div>
+<div dir="auto">Des appartements.</div>
+<div dir="auto">Des objets &agrave; vendre.</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">Craig accepte. Sans r&eacute;fl&eacute;chir.</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">Il d&eacute;cide alors de mettre la liste sur un site web.</div>
+<div dir="auto">Aucun designer.</div>
+<div dir="auto">Aucun logo.</div>
+<div dir="auto">Aucune vision &ldquo;startup&rdquo;.</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">Juste du texte. Brut. Fonctionnel.</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">Le site s&rsquo;appelle Craigslist.</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">Pendant que la Silicon Valley s&rsquo;emballe pour les lev&eacute;es de fonds, Craig fait exactement l&rsquo;inverse.</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">Il ne redesign jamais le site.</div>
+<div dir="auto">Il n&rsquo;ajoute presque aucune fonctionnalit&eacute;.</div>
+<div dir="auto">Il ne d&eacute;pense pas un dollar en marketing.</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">R&eacute;sultat ?</div>
+<div dir="auto">Craigslist devient un r&eacute;flexe culturel.</div>
+<div dir="auto">Des millions de personnes l&rsquo;utilisent chaque jour.</div>
+<div dir="auto">Dans des dizaines de pays.</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">Aujourd&rsquo;hui, le site g&eacute;n&egrave;re environ 700 millions de dollars par an.</div>
+<div dir="auto">Avec une &eacute;quipe minuscule</div>
+<div dir="auto">Et sans capital-risque.</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">Un jour, une offre tombe :</div>
+<div dir="auto">11 milliards de dollars pour racheter Craigslist.</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">Craig refuse l'offre parce qu&rsquo;il estime avoir d&eacute;j&agrave; assez.</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">Il pr&eacute;f&egrave;re garder le site tel quel.</div>
+<div dir="auto">Et consacrer son argent &agrave; des causes qui lui tiennent &agrave; c&oelig;ur.</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">Moralit&eacute; ?</div>
+<div dir="auto">Parfois, ce qui para&icirc;t d&eacute;pass&eacute;, lent ou &ldquo;mal fait&rdquo;</div>
+<div dir="auto">Est simplement parfaitement adapt&eacute; &agrave; son usage.</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">Nous sommes <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/ghostroardigital?__cft__[0]=AZZaXTh6sMMksRufHOxuUt2q9am6MO4pbLWbXFYD-ZQDgMK1fZcnNjjQnzT_4tMvNw3cW-ByjekPNO78vEc_7TQg5pLoA0Kec15Iu_lPbdpNhXFFikNwUCEZ6j7dPf4xSNxhEAYXSd8jbgUmDa06dNQGpJudAWXY4bvhshvPYTqZLbPekZMS6eWD35xXhXCYVtA&amp;__tn__=-]K-R"><span class="xt0psk2"><span class="xjp7ctv">Ghostroar</span></span></a></span> Digital et nous accompagnons les entreprises dans leur processus de Digitalisation. Pense &agrave; t'abonner !</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto"><span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/internet?__eep__=6&amp;__cft__[0]=AZZaXTh6sMMksRufHOxuUt2q9am6MO4pbLWbXFYD-ZQDgMK1fZcnNjjQnzT_4tMvNw3cW-ByjekPNO78vEc_7TQg5pLoA0Kec15Iu_lPbdpNhXFFikNwUCEZ6j7dPf4xSNxhEAYXSd8jbgUmDa06dNQGpJudAWXY4bvhshvPYTqZLbPekZMS6eWD35xXhXCYVtA&amp;__tn__=*NK-R">#INTERNET</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/website?__eep__=6&amp;__cft__[0]=AZZaXTh6sMMksRufHOxuUt2q9am6MO4pbLWbXFYD-ZQDgMK1fZcnNjjQnzT_4tMvNw3cW-ByjekPNO78vEc_7TQg5pLoA0Kec15Iu_lPbdpNhXFFikNwUCEZ6j7dPf4xSNxhEAYXSd8jbgUmDa06dNQGpJudAWXY4bvhshvPYTqZLbPekZMS6eWD35xXhXCYVtA&amp;__tn__=*NK-R">#website</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/ghostroardigital?__eep__=6&amp;__cft__[0]=AZZaXTh6sMMksRufHOxuUt2q9am6MO4pbLWbXFYD-ZQDgMK1fZcnNjjQnzT_4tMvNw3cW-ByjekPNO78vEc_7TQg5pLoA0Kec15Iu_lPbdpNhXFFikNwUCEZ6j7dPf4xSNxhEAYXSd8jbgUmDa06dNQGpJudAWXY4bvhshvPYTqZLbPekZMS6eWD35xXhXCYVtA&amp;__tn__=*NK-R">#GhostroarDigital</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/conceptionlogicielle?__eep__=6&amp;__cft__[0]=AZZaXTh6sMMksRufHOxuUt2q9am6MO4pbLWbXFYD-ZQDgMK1fZcnNjjQnzT_4tMvNw3cW-ByjekPNO78vEc_7TQg5pLoA0Kec15Iu_lPbdpNhXFFikNwUCEZ6j7dPf4xSNxhEAYXSd8jbgUmDa06dNQGpJudAWXY4bvhshvPYTqZLbPekZMS6eWD35xXhXCYVtA&amp;__tn__=*NK-R">#ConceptionLogicielle</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/projetdigital?__eep__=6&amp;__cft__[0]=AZZaXTh6sMMksRufHOxuUt2q9am6MO4pbLWbXFYD-ZQDgMK1fZcnNjjQnzT_4tMvNw3cW-ByjekPNO78vEc_7TQg5pLoA0Kec15Iu_lPbdpNhXFFikNwUCEZ6j7dPf4xSNxhEAYXSd8jbgUmDa06dNQGpJudAWXY4bvhshvPYTqZLbPekZMS6eWD35xXhXCYVtA&amp;__tn__=*NK-R">#projetdigital</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/developpeur?__eep__=6&amp;__cft__[0]=AZZaXTh6sMMksRufHOxuUt2q9am6MO4pbLWbXFYD-ZQDgMK1fZcnNjjQnzT_4tMvNw3cW-ByjekPNO78vEc_7TQg5pLoA0Kec15Iu_lPbdpNhXFFikNwUCEZ6j7dPf4xSNxhEAYXSd8jbgUmDa06dNQGpJudAWXY4bvhshvPYTqZLbPekZMS6eWD35xXhXCYVtA&amp;__tn__=*NK-R">#developpeur</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/developpementmobile?__eep__=6&amp;__cft__[0]=AZZaXTh6sMMksRufHOxuUt2q9am6MO4pbLWbXFYD-ZQDgMK1fZcnNjjQnzT_4tMvNw3cW-ByjekPNO78vEc_7TQg5pLoA0Kec15Iu_lPbdpNhXFFikNwUCEZ6j7dPf4xSNxhEAYXSd8jbgUmDa06dNQGpJudAWXY4bvhshvPYTqZLbPekZMS6eWD35xXhXCYVtA&amp;__tn__=*NK-R">#developpementmobile</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/appmobile?__eep__=6&amp;__cft__[0]=AZZaXTh6sMMksRufHOxuUt2q9am6MO4pbLWbXFYD-ZQDgMK1fZcnNjjQnzT_4tMvNw3cW-ByjekPNO78vEc_7TQg5pLoA0Kec15Iu_lPbdpNhXFFikNwUCEZ6j7dPf4xSNxhEAYXSd8jbgUmDa06dNQGpJudAWXY4bvhshvPYTqZLbPekZMS6eWD35xXhXCYVtA&amp;__tn__=*NK-R">#appmobile</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/webdesign?__eep__=6&amp;__cft__[0]=AZZaXTh6sMMksRufHOxuUt2q9am6MO4pbLWbXFYD-ZQDgMK1fZcnNjjQnzT_4tMvNw3cW-ByjekPNO78vEc_7TQg5pLoA0Kec15Iu_lPbdpNhXFFikNwUCEZ6j7dPf4xSNxhEAYXSd8jbgUmDa06dNQGpJudAWXY4bvhshvPYTqZLbPekZMS6eWD35xXhXCYVtA&amp;__tn__=*NK-R">#webdesign</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/siteweb?__eep__=6&amp;__cft__[0]=AZZaXTh6sMMksRufHOxuUt2q9am6MO4pbLWbXFYD-ZQDgMK1fZcnNjjQnzT_4tMvNw3cW-ByjekPNO78vEc_7TQg5pLoA0Kec15Iu_lPbdpNhXFFikNwUCEZ6j7dPf4xSNxhEAYXSd8jbgUmDa06dNQGpJudAWXY4bvhshvPYTqZLbPekZMS6eWD35xXhXCYVtA&amp;__tn__=*NK-R">#siteweb</a></span></div>
+</div>
+    [3] => 1
+    [4] => 11
+    [5] => 
+    [6] => 2025-12-18 18:01:33
+    [7] => en_attente
+)
+
+[18-Dec-2025 18:01:33 Europe/Paris] SUCCÈS: Article créé avec ID: 5, Statut: en_attente, Date programmée: , Date réelle: 2025-12-18 18:01:33
+[19-Dec-2025 12:45:14 Europe/Paris] === ACTION DÉTECTÉE: AJOUTER ARTICLE ===
+[19-Dec-2025 12:45:14 Europe/Paris] === DONNÉES DU FORMULAIRE ===
+[19-Dec-2025 12:45:14 Europe/Paris] Action: ajouter
+[19-Dec-2025 12:45:14 Europe/Paris] Action Type: soumettre
+[19-Dec-2025 12:45:14 Europe/Paris] Titre: Fuite Massve chez Pornhub : Les Leçons d'un Gigantesque Piratage pour votre Sécurité Numérique<br>
+[19-Dec-2025 12:45:14 Europe/Paris] Description: La récente cyberattaque contre P*rnhub a exposé les données personnelles de millions d'utilisateurs. Au-delà du scandale, cet incident majeur rappelle brutalement que tous les services en ligne sont vulnérables
+[19-Dec-2025 12:45:14 Europe/Paris] Contenu (premiers 100 caractères): <div class="xdj266r x14z9mp xat24cr x1lziwak x1vvkbs x126k92a">&nbsp;</div>
+<div class="x14z9mp xat
+[19-Dec-2025 12:45:14 Europe/Paris] Catégorie ID: 4
+[19-Dec-2025 12:45:14 Europe/Paris] Date publication: 
+[19-Dec-2025 12:45:14 Europe/Paris] Heure publication: 
+[19-Dec-2025 12:45:14 Europe/Paris] Article ID: 0
+[19-Dec-2025 12:45:14 Europe/Paris] === VÉRIFICATION DE LA TABLE ARTICLES ===
+[19-Dec-2025 12:45:14 Europe/Paris] Colonnes disponibles: id, titre, description, contenu, categorie, id_redacteur, date_creation, date_publication_programmee, date_publication_reelle, statut, categorie_id, date_modification, valide, nb_vues, epingle, modifie_apres_rejet
+[19-Dec-2025 12:45:14 Europe/Paris] Mode: SOUMISSION IMMÉDIATE - Statut: en_attente, Date réelle: 2025-12-19 12:45:14
+[19-Dec-2025 12:45:14 Europe/Paris] === CRÉATION D'UN NOUVEL ARTICLE ===
+[19-Dec-2025 12:45:14 Europe/Paris] SQL d'insertion: INSERT INTO articles 
+                                (titre, description, contenu, categorie_id, id_redacteur, 
+                                 date_creation, date_modification,
+                                 date_publication_programmee, date_publication_reelle, statut, valide, epingle) 
+                                VALUES (?, ?, ?, ?, ?, NOW(), NOW(), ?, ?, ?, 'en_attente', 0)
+[19-Dec-2025 12:45:14 Europe/Paris] Params: Array
+(
+    [0] => Fuite Massve chez Pornhub : Les Leçons d'un Gigantesque Piratage pour votre Sécurité Numérique<br>
+    [1] => La récente cyberattaque contre P*rnhub a exposé les données personnelles de millions d'utilisateurs. Au-delà du scandale, cet incident majeur rappelle brutalement que tous les services en ligne sont vulnérables
+    [2] => <div class="xdj266r x14z9mp xat24cr x1lziwak x1vvkbs x126k92a">&nbsp;</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">Le c&eacute;l&egrave;bre site de streaming pour adultes Pornhub a r&eacute;cemment &eacute;t&eacute; la cible d&rsquo;une cyberattaque majeure. R&eacute;sultat : les donn&eacute;es personnelles de pr&egrave;s de 200 millions d&rsquo;abonn&eacute;s premium auraient &eacute;t&eacute; compromises.</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">Le groupe de hackers ShinyHunters affirme &ecirc;tre &agrave; l&rsquo;origine de l&rsquo;attaque, apr&egrave;s avoir infiltr&eacute; Mixpanel, un prestataire utilis&eacute; par Pornhub. Les cybercriminels r&eacute;clament une ran&ccedil;on en Bitcoin, mena&ccedil;ant de rendre publiques les informations vol&eacute;es.</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">Quelques chiffres pour mesurer l&rsquo;ampleur :</div>
+<div dir="auto">Por*nhub enregistre environ 100 millions de visites par jour, soit plus de 36 milliards par an. C&rsquo;est un g&eacute;ant du web, &agrave; la crois&eacute;e du streaming, du business et de l&rsquo;industrie adulte. &Agrave; ce niveau, la moindre faille devient imm&eacute;diatement un probl&egrave;me mondial.</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">Les donn&eacute;es potentiellement expos&eacute;es comprennent notamment :</div>
+<div dir="auto"><span class="html-span xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs x3nfvp2 x1j61x8r x1fcty0u xdj266r xat24cr xm2jcoa x1mpyi22 xxymvpz xlup9mm x1kky2od"><img class="xz74otr x15mokao x1ga7v0g x16uus16 xbiv7yw" src="https://z-p3-static.xx.fbcdn.net/images/emoji.php/v9/t8f/1/16/1f449_1f3fe.png" alt="👉🏾" width="16" height="16"></span> Les adresses e-mail</div>
+<div dir="auto"><span class="html-span xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs x3nfvp2 x1j61x8r x1fcty0u xdj266r xat24cr xm2jcoa x1mpyi22 xxymvpz xlup9mm x1kky2od"><img class="xz74otr x15mokao x1ga7v0g x16uus16 xbiv7yw" src="https://z-p3-static.xx.fbcdn.net/images/emoji.php/v9/t8f/1/16/1f449_1f3fe.png" alt="👉🏾" width="16" height="16"></span> Les historiques de navigation</div>
+<div dir="auto"><span class="html-span xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs x3nfvp2 x1j61x8r x1fcty0u xdj266r xat24cr xm2jcoa x1mpyi22 xxymvpz xlup9mm x1kky2od"><img class="xz74otr x15mokao x1ga7v0g x16uus16 xbiv7yw" src="https://z-p3-static.xx.fbcdn.net/images/emoji.php/v9/t8f/1/16/1f449_1f3fe.png" alt="👉🏾" width="16" height="16"></span> Les activit&eacute;s des utilisateurs sur la plateforme</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">Cet incident rappelle une r&eacute;alit&eacute; souvent sous-estim&eacute;e : la navigation sur des sites pour adultes peut repr&eacute;senter un risque s&eacute;rieux pour la vie priv&eacute;e, la s&eacute;curit&eacute; en ligne et m&ecirc;me la r&eacute;putation personnelle.</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto"><span class="html-span xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs x3nfvp2 x1j61x8r x1fcty0u xdj266r xat24cr xm2jcoa x1mpyi22 xxymvpz xlup9mm x1kky2od"><img class="xz74otr x15mokao x1ga7v0g x16uus16 xbiv7yw" src="https://z-p3-static.xx.fbcdn.net/images/emoji.php/v9/t2c/1/16/1f510.png" alt="🔐" width="16" height="16"></span> Quelques bonnes pratiques pour mieux vous prot&eacute;ger :</div>
+<div dir="auto"><span class="html-span xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs x3nfvp2 x1j61x8r x1fcty0u xdj266r xat24cr xm2jcoa x1mpyi22 xxymvpz xlup9mm x1kky2od"><img class="xz74otr x15mokao x1ga7v0g x16uus16 xbiv7yw" src="https://z-p3-static.xx.fbcdn.net/images/emoji.php/v9/t8f/1/16/1f449_1f3fe.png" alt="👉🏾" width="16" height="16"></span> Utilisez des mots de passe robustes et diff&eacute;rents pour chaque service</div>
+<div dir="auto"><span class="html-span xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs x3nfvp2 x1j61x8r x1fcty0u xdj266r xat24cr xm2jcoa x1mpyi22 xxymvpz xlup9mm x1kky2od"><img class="xz74otr x15mokao x1ga7v0g x16uus16 xbiv7yw" src="https://z-p3-static.xx.fbcdn.net/images/emoji.php/v9/t8f/1/16/1f449_1f3fe.png" alt="👉🏾" width="16" height="16"></span> Activez la double authentification d&egrave;s que possible</div>
+<div dir="auto"><span class="html-span xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs x3nfvp2 x1j61x8r x1fcty0u xdj266r xat24cr xm2jcoa x1mpyi22 xxymvpz xlup9mm x1kky2od"><img class="xz74otr x15mokao x1ga7v0g x16uus16 xbiv7yw" src="https://z-p3-static.xx.fbcdn.net/images/emoji.php/v9/t8f/1/16/1f449_1f3fe.png" alt="👉🏾" width="16" height="16"></span> Ne partagez jamais d&rsquo;informations sensibles sur des plateformes douteuses</div>
+<div dir="auto"><span class="html-span xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs x3nfvp2 x1j61x8r x1fcty0u xdj266r xat24cr xm2jcoa x1mpyi22 xxymvpz xlup9mm x1kky2od"><img class="xz74otr x15mokao x1ga7v0g x16uus16 xbiv7yw" src="https://z-p3-static.xx.fbcdn.net/images/emoji.php/v9/t8f/1/16/1f449_1f3fe.png" alt="👉🏾" width="16" height="16"></span> Utilisez un VPN pour masquer et s&eacute;curiser votre adresse IP</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">La cybers&eacute;curit&eacute; n&rsquo;est plus une option. Elle concerne tout le monde.</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto"><span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/cybers%C3%A9curit%C3%A9?__eep__=6&amp;__cft__[0]=AZZbcEDsXo8GLDDN1puitAfYNd_jzag1YFgFDUFWbo-krcpu_fsJ8j1zd2djGxCgCdqKaDrtkrMZPFt0blkyHtf2r8G1g3uRmg-Jtn1bKYpUlzxTvunjgI3JQhR_R0gudAWgmCBWjB5Ns_L-cX12BLmDzEPBdr4qfr77vUt2Rg2HiyFpYZQfIz31TdW-6NE5xGw&amp;__tn__=*NK-R">#CyberS&eacute;curit&eacute;</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/ghostroar?__eep__=6&amp;__cft__[0]=AZZbcEDsXo8GLDDN1puitAfYNd_jzag1YFgFDUFWbo-krcpu_fsJ8j1zd2djGxCgCdqKaDrtkrMZPFt0blkyHtf2r8G1g3uRmg-Jtn1bKYpUlzxTvunjgI3JQhR_R0gudAWgmCBWjB5Ns_L-cX12BLmDzEPBdr4qfr77vUt2Rg2HiyFpYZQfIz31TdW-6NE5xGw&amp;__tn__=*NK-R">#ghostroar</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/fuitededonn%C3%A9es?__eep__=6&amp;__cft__[0]=AZZbcEDsXo8GLDDN1puitAfYNd_jzag1YFgFDUFWbo-krcpu_fsJ8j1zd2djGxCgCdqKaDrtkrMZPFt0blkyHtf2r8G1g3uRmg-Jtn1bKYpUlzxTvunjgI3JQhR_R0gudAWgmCBWjB5Ns_L-cX12BLmDzEPBdr4qfr77vUt2Rg2HiyFpYZQfIz31TdW-6NE5xGw&amp;__tn__=*NK-R">#FuiteDeDonn&eacute;es</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/databreach?__eep__=6&amp;__cft__[0]=AZZbcEDsXo8GLDDN1puitAfYNd_jzag1YFgFDUFWbo-krcpu_fsJ8j1zd2djGxCgCdqKaDrtkrMZPFt0blkyHtf2r8G1g3uRmg-Jtn1bKYpUlzxTvunjgI3JQhR_R0gudAWgmCBWjB5Ns_L-cX12BLmDzEPBdr4qfr77vUt2Rg2HiyFpYZQfIz31TdW-6NE5xGw&amp;__tn__=*NK-R">#DataBreach</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/viepriv%C3%A9e?__eep__=6&amp;__cft__[0]=AZZbcEDsXo8GLDDN1puitAfYNd_jzag1YFgFDUFWbo-krcpu_fsJ8j1zd2djGxCgCdqKaDrtkrMZPFt0blkyHtf2r8G1g3uRmg-Jtn1bKYpUlzxTvunjgI3JQhR_R0gudAWgmCBWjB5Ns_L-cX12BLmDzEPBdr4qfr77vUt2Rg2HiyFpYZQfIz31TdW-6NE5xGw&amp;__tn__=*NK-R">#ViePriv&eacute;e</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/s%C3%A9curit%C3%A9enligne?__eep__=6&amp;__cft__[0]=AZZbcEDsXo8GLDDN1puitAfYNd_jzag1YFgFDUFWbo-krcpu_fsJ8j1zd2djGxCgCdqKaDrtkrMZPFt0blkyHtf2r8G1g3uRmg-Jtn1bKYpUlzxTvunjgI3JQhR_R0gudAWgmCBWjB5Ns_L-cX12BLmDzEPBdr4qfr77vUt2Rg2HiyFpYZQfIz31TdW-6NE5xGw&amp;__tn__=*NK-R">#S&eacute;curit&eacute;EnLigne</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/hacking?__eep__=6&amp;__cft__[0]=AZZbcEDsXo8GLDDN1puitAfYNd_jzag1YFgFDUFWbo-krcpu_fsJ8j1zd2djGxCgCdqKaDrtkrMZPFt0blkyHtf2r8G1g3uRmg-Jtn1bKYpUlzxTvunjgI3JQhR_R0gudAWgmCBWjB5Ns_L-cX12BLmDzEPBdr4qfr77vUt2Rg2HiyFpYZQfIz31TdW-6NE5xGw&amp;__tn__=*NK-R">#Hacking</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/protectiondesdonn%C3%A9es?__eep__=6&amp;__cft__[0]=AZZbcEDsXo8GLDDN1puitAfYNd_jzag1YFgFDUFWbo-krcpu_fsJ8j1zd2djGxCgCdqKaDrtkrMZPFt0blkyHtf2r8G1g3uRmg-Jtn1bKYpUlzxTvunjgI3JQhR_R0gudAWgmCBWjB5Ns_L-cX12BLmDzEPBdr4qfr77vUt2Rg2HiyFpYZQfIz31TdW-6NE5xGw&amp;__tn__=*NK-R">#ProtectionDesDonn&eacute;es</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/vpn?__eep__=6&amp;__cft__[0]=AZZbcEDsXo8GLDDN1puitAfYNd_jzag1YFgFDUFWbo-krcpu_fsJ8j1zd2djGxCgCdqKaDrtkrMZPFt0blkyHtf2r8G1g3uRmg-Jtn1bKYpUlzxTvunjgI3JQhR_R0gudAWgmCBWjB5Ns_L-cX12BLmDzEPBdr4qfr77vUt2Rg2HiyFpYZQfIz31TdW-6NE5xGw&amp;__tn__=*NK-R">#VPN</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/cybers%C3%A9curit%C3%A9africaine?__eep__=6&amp;__cft__[0]=AZZbcEDsXo8GLDDN1puitAfYNd_jzag1YFgFDUFWbo-krcpu_fsJ8j1zd2djGxCgCdqKaDrtkrMZPFt0blkyHtf2r8G1g3uRmg-Jtn1bKYpUlzxTvunjgI3JQhR_R0gudAWgmCBWjB5Ns_L-cX12BLmDzEPBdr4qfr77vUt2Rg2HiyFpYZQfIz31TdW-6NE5xGw&amp;__tn__=*NK-R">#Cybers&eacute;curit&eacute;Africaine</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/digitalresponsable?__eep__=6&amp;__cft__[0]=AZZbcEDsXo8GLDDN1puitAfYNd_jzag1YFgFDUFWbo-krcpu_fsJ8j1zd2djGxCgCdqKaDrtkrMZPFt0blkyHtf2r8G1g3uRmg-Jtn1bKYpUlzxTvunjgI3JQhR_R0gudAWgmCBWjB5Ns_L-cX12BLmDzEPBdr4qfr77vUt2Rg2HiyFpYZQfIz31TdW-6NE5xGw&amp;__tn__=*NK-R">#DigitalResponsable</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/privacymatters?__eep__=6&amp;__cft__[0]=AZZbcEDsXo8GLDDN1puitAfYNd_jzag1YFgFDUFWbo-krcpu_fsJ8j1zd2djGxCgCdqKaDrtkrMZPFt0blkyHtf2r8G1g3uRmg-Jtn1bKYpUlzxTvunjgI3JQhR_R0gudAWgmCBWjB5Ns_L-cX12BLmDzEPBdr4qfr77vUt2Rg2HiyFpYZQfIz31TdW-6NE5xGw&amp;__tn__=*NK-R">#PrivacyMatters</a></span></div>
+</div>
+    [3] => 4
+    [4] => 11
+    [5] => 
+    [6] => 2025-12-19 12:45:14
+    [7] => en_attente
+)
+
+[19-Dec-2025 12:45:14 Europe/Paris] SUCCÈS: Article créé avec ID: 6, Statut: en_attente, Date programmée: , Date réelle: 2025-12-19 12:45:14
+[19-Dec-2025 13:04:41 Europe/Paris] === ACTION DÉTECTÉE: AJOUTER ARTICLE ===
+[19-Dec-2025 13:04:41 Europe/Paris] === DONNÉES DU FORMULAIRE ===
+[19-Dec-2025 13:04:41 Europe/Paris] Action: ajouter
+[19-Dec-2025 13:04:41 Europe/Paris] Action Type: soumettre
+[19-Dec-2025 13:04:41 Europe/Paris] Titre: Un Ministre IA en Albanie : Révolution ou Dérive ?
+[19-Dec-2025 13:04:41 Europe/Paris] Description: L'Albanie a nommé une Intelligence Artificielle (Diella) à un poste ministériel pour surveiller les marchés publics. Cette décision audacieuse soulève des questions fondamentales sur l'éthique, la responsabilité et la souveraineté numérique
+[19-Dec-2025 13:04:41 Europe/Paris] Contenu (premiers 100 caractères): <div class="xdj266r x14z9mp xat24cr x1lziwak x1vvkbs x126k92a">&nbsp;</div>
+<div class="x14z9mp xat
+[19-Dec-2025 13:04:41 Europe/Paris] Catégorie ID: 3
+[19-Dec-2025 13:04:41 Europe/Paris] Date publication: 
+[19-Dec-2025 13:04:41 Europe/Paris] Heure publication: 
+[19-Dec-2025 13:04:41 Europe/Paris] Article ID: 0
+[19-Dec-2025 13:04:41 Europe/Paris] === VÉRIFICATION DE LA TABLE ARTICLES ===
+[19-Dec-2025 13:04:41 Europe/Paris] Colonnes disponibles: id, titre, description, contenu, categorie, id_redacteur, date_creation, date_publication_programmee, date_publication_reelle, statut, categorie_id, date_modification, valide, nb_vues, epingle, modifie_apres_rejet
+[19-Dec-2025 13:04:41 Europe/Paris] Mode: SOUMISSION IMMÉDIATE - Statut: en_attente, Date réelle: 2025-12-19 13:04:41
+[19-Dec-2025 13:04:41 Europe/Paris] === CRÉATION D'UN NOUVEL ARTICLE ===
+[19-Dec-2025 13:04:41 Europe/Paris] SQL d'insertion: INSERT INTO articles 
+                                (titre, description, contenu, categorie_id, id_redacteur, 
+                                 date_creation, date_modification,
+                                 date_publication_programmee, date_publication_reelle, statut, valide, epingle) 
+                                VALUES (?, ?, ?, ?, ?, NOW(), NOW(), ?, ?, ?, 'en_attente', 0)
+[19-Dec-2025 13:04:41 Europe/Paris] Params: Array
+(
+    [0] => Un Ministre IA en Albanie : Révolution ou Dérive ?
+    [1] => L'Albanie a nommé une Intelligence Artificielle (Diella) à un poste ministériel pour surveiller les marchés publics. Cette décision audacieuse soulève des questions fondamentales sur l'éthique, la responsabilité et la souveraineté numérique
+    [2] => <div class="xdj266r x14z9mp xat24cr x1lziwak x1vvkbs x126k92a">&nbsp;</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">Oui, vous avez bien lu&nbsp;<span class="html-span xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs x3nfvp2 x1j61x8r x1fcty0u xdj266r xat24cr xm2jcoa x1mpyi22 xxymvpz xlup9mm x1kky2od"><img class="xz74otr x15mokao x1ga7v0g x16uus16 xbiv7yw" src="https://z-p3-static.xx.fbcdn.net/images/emoji.php/v9/tc1/1/16/1f62e.png" alt="😮" width="16" height="16"></span></div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">Son nom : Diella &mdash; &ldquo;soleil&rdquo; en albanais.</div>
+<div dir="auto">C&rsquo;est le Premier ministre Edi Rama qui l&rsquo;a choisie pour superviser les march&eacute;s publics, avec un double objectif : limiter la corruption et acc&eacute;l&eacute;rer l&rsquo;int&eacute;gration du pays &agrave; l&rsquo;Union europ&eacute;enne.</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">&Agrave; l&rsquo;origine, Diella n&rsquo;&eacute;tait qu&rsquo;un chatbot con&ccedil;u pour accompagner les citoyens dans l&rsquo;utilisation des services administratifs en ligne. Aujourd&rsquo;hui, elle est repr&eacute;sent&eacute;e sous les traits d&rsquo;une femme en tenue traditionnelle albanaise et assume un r&ocirc;le minist&eacute;riel &agrave; part enti&egrave;re.</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">Forc&eacute;ment, cette d&eacute;cision soul&egrave;ve de nombreuses interrogations <span class="html-span xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs x3nfvp2 x1j61x8r x1fcty0u xdj266r xat24cr xm2jcoa x1mpyi22 xxymvpz xlup9mm x1kky2od"><img class="xz74otr x15mokao x1ga7v0g x16uus16 xbiv7yw" src="https://z-p3-static.xx.fbcdn.net/images/emoji.php/v9/t34/1/16/1f914.png" alt="🤔" width="16" height="16"></span></div>
+<div dir="auto"><span class="html-span xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs x3nfvp2 x1j61x8r x1fcty0u xdj266r xat24cr xm2jcoa x1mpyi22 xxymvpz xlup9mm x1kky2od"><img class="xz74otr x15mokao x1ga7v0g x16uus16 xbiv7yw" src="https://z-p3-static.xx.fbcdn.net/images/emoji.php/v9/t9e/1/16/27a1.png" alt="➡️" width="16" height="16"></span> Une IA peut-elle l&eacute;galement occuper une fonction politique ?</div>
+<div dir="auto"><span class="html-span xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs x3nfvp2 x1j61x8r x1fcty0u xdj266r xat24cr xm2jcoa x1mpyi22 xxymvpz xlup9mm x1kky2od"><img class="xz74otr x15mokao x1ga7v0g x16uus16 xbiv7yw" src="https://z-p3-static.xx.fbcdn.net/images/emoji.php/v9/t9e/1/16/27a1.png" alt="➡️" width="16" height="16"></span> Qui est r&eacute;ellement responsable de ses d&eacute;cisions ?</div>
+<div dir="auto"><span class="html-span xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs x3nfvp2 x1j61x8r x1fcty0u xdj266r xat24cr xm2jcoa x1mpyi22 xxymvpz xlup9mm x1kky2od"><img class="xz74otr x15mokao x1ga7v0g x16uus16 xbiv7yw" src="https://z-p3-static.xx.fbcdn.net/images/emoji.php/v9/t9e/1/16/27a1.png" alt="➡️" width="16" height="16"></span> Quels sont les v&eacute;ritables garde-fous humains ?</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto">&Agrave; cela s&rsquo;ajoute un enjeu crucial : la souverainet&eacute; num&eacute;rique. M&ecirc;me si aucune confirmation officielle n&rsquo;a &eacute;t&eacute; donn&eacute;e, plusieurs experts estiment que Diella s&rsquo;appuierait sur une technologie am&eacute;ricaine (OpenAI) h&eacute;berg&eacute;e sur le cloud de Microsoft.</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto"><span class="html-span xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs x3nfvp2 x1j61x8r x1fcty0u xdj266r xat24cr xm2jcoa x1mpyi22 xxymvpz xlup9mm x1kky2od"><img class="xz74otr x15mokao x1ga7v0g x16uus16 xbiv7yw" src="https://z-p3-static.xx.fbcdn.net/images/emoji.php/v9/t51/1/16/1f449.png" alt="👉" width="16" height="16"></span> Et vous, r&eacute;volution indispensable ou d&eacute;rive dangereuse ?</div>
+</div>
+<div class="x14z9mp xat24cr x1lziwak x1vvkbs xtlvy1s x126k92a">
+<div dir="auto"><span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/intelligenceartificielle?__eep__=6&amp;__cft__[0]=AZYgp_QY4QsEt6vDnDymIwa8PU10pdeRI-TpF4Spa09NnM4Q5e6dc4ZW8WCdM13WaHcsajHRB-q9z8322b-toaxeNd_RGwfPDp1MxruSeqVHj4AkOzkUXM304oCC0hNZ1XikBIMya5czjMJDeRWSBQSD71WVeB3ghyp3yqMn2-f9HbPyH434vEJBDrxCaGelS5g&amp;__tn__=*NK-R">#IntelligenceArtificielle</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/ia?__eep__=6&amp;__cft__[0]=AZYgp_QY4QsEt6vDnDymIwa8PU10pdeRI-TpF4Spa09NnM4Q5e6dc4ZW8WCdM13WaHcsajHRB-q9z8322b-toaxeNd_RGwfPDp1MxruSeqVHj4AkOzkUXM304oCC0hNZ1XikBIMya5czjMJDeRWSBQSD71WVeB3ghyp3yqMn2-f9HbPyH434vEJBDrxCaGelS5g&amp;__tn__=*NK-R">#IA</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/techetpolitique?__eep__=6&amp;__cft__[0]=AZYgp_QY4QsEt6vDnDymIwa8PU10pdeRI-TpF4Spa09NnM4Q5e6dc4ZW8WCdM13WaHcsajHRB-q9z8322b-toaxeNd_RGwfPDp1MxruSeqVHj4AkOzkUXM304oCC0hNZ1XikBIMya5czjMJDeRWSBQSD71WVeB3ghyp3yqMn2-f9HbPyH434vEJBDrxCaGelS5g&amp;__tn__=*NK-R">#TechEtPolitique</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/transformationdigitale?__eep__=6&amp;__cft__[0]=AZYgp_QY4QsEt6vDnDymIwa8PU10pdeRI-TpF4Spa09NnM4Q5e6dc4ZW8WCdM13WaHcsajHRB-q9z8322b-toaxeNd_RGwfPDp1MxruSeqVHj4AkOzkUXM304oCC0hNZ1XikBIMya5czjMJDeRWSBQSD71WVeB3ghyp3yqMn2-f9HbPyH434vEJBDrxCaGelS5g&amp;__tn__=*NK-R">#TransformationDigitale</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/innovation?__eep__=6&amp;__cft__[0]=AZYgp_QY4QsEt6vDnDymIwa8PU10pdeRI-TpF4Spa09NnM4Q5e6dc4ZW8WCdM13WaHcsajHRB-q9z8322b-toaxeNd_RGwfPDp1MxruSeqVHj4AkOzkUXM304oCC0hNZ1XikBIMya5czjMJDeRWSBQSD71WVeB3ghyp3yqMn2-f9HbPyH434vEJBDrxCaGelS5g&amp;__tn__=*NK-R">#Innovation</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/gouvernancenum%C3%A9rique?__eep__=6&amp;__cft__[0]=AZYgp_QY4QsEt6vDnDymIwa8PU10pdeRI-TpF4Spa09NnM4Q5e6dc4ZW8WCdM13WaHcsajHRB-q9z8322b-toaxeNd_RGwfPDp1MxruSeqVHj4AkOzkUXM304oCC0hNZ1XikBIMya5czjMJDeRWSBQSD71WVeB3ghyp3yqMn2-f9HbPyH434vEJBDrxCaGelS5g&amp;__tn__=*NK-R">#GouvernanceNum&eacute;rique</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/souverainet%C3%A9num%C3%A9rique?__eep__=6&amp;__cft__[0]=AZYgp_QY4QsEt6vDnDymIwa8PU10pdeRI-TpF4Spa09NnM4Q5e6dc4ZW8WCdM13WaHcsajHRB-q9z8322b-toaxeNd_RGwfPDp1MxruSeqVHj4AkOzkUXM304oCC0hNZ1XikBIMya5czjMJDeRWSBQSD71WVeB3ghyp3yqMn2-f9HbPyH434vEJBDrxCaGelS5g&amp;__tn__=*NK-R">#Souverainet&eacute;Num&eacute;rique</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/futurdutravail?__eep__=6&amp;__cft__[0]=AZYgp_QY4QsEt6vDnDymIwa8PU10pdeRI-TpF4Spa09NnM4Q5e6dc4ZW8WCdM13WaHcsajHRB-q9z8322b-toaxeNd_RGwfPDp1MxruSeqVHj4AkOzkUXM304oCC0hNZ1XikBIMya5czjMJDeRWSBQSD71WVeB3ghyp3yqMn2-f9HbPyH434vEJBDrxCaGelS5g&amp;__tn__=*NK-R">#FuturDuTravail</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/technews?__eep__=6&amp;__cft__[0]=AZYgp_QY4QsEt6vDnDymIwa8PU10pdeRI-TpF4Spa09NnM4Q5e6dc4ZW8WCdM13WaHcsajHRB-q9z8322b-toaxeNd_RGwfPDp1MxruSeqVHj4AkOzkUXM304oCC0hNZ1XikBIMya5czjMJDeRWSBQSD71WVeB3ghyp3yqMn2-f9HbPyH434vEJBDrxCaGelS5g&amp;__tn__=*NK-R">#TechNews</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/digital?__eep__=6&amp;__cft__[0]=AZYgp_QY4QsEt6vDnDymIwa8PU10pdeRI-TpF4Spa09NnM4Q5e6dc4ZW8WCdM13WaHcsajHRB-q9z8322b-toaxeNd_RGwfPDp1MxruSeqVHj4AkOzkUXM304oCC0hNZ1XikBIMya5czjMJDeRWSBQSD71WVeB3ghyp3yqMn2-f9HbPyH434vEJBDrxCaGelS5g&amp;__tn__=*NK-R">#Digital</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/%C3%A9thiqueia?__eep__=6&amp;__cft__[0]=AZYgp_QY4QsEt6vDnDymIwa8PU10pdeRI-TpF4Spa09NnM4Q5e6dc4ZW8WCdM13WaHcsajHRB-q9z8322b-toaxeNd_RGwfPDp1MxruSeqVHj4AkOzkUXM304oCC0hNZ1XikBIMya5czjMJDeRWSBQSD71WVeB3ghyp3yqMn2-f9HbPyH434vEJBDrxCaGelS5g&amp;__tn__=*NK-R">#&Eacute;thiqueIA</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/europe?__eep__=6&amp;__cft__[0]=AZYgp_QY4QsEt6vDnDymIwa8PU10pdeRI-TpF4Spa09NnM4Q5e6dc4ZW8WCdM13WaHcsajHRB-q9z8322b-toaxeNd_RGwfPDp1MxruSeqVHj4AkOzkUXM304oCC0hNZ1XikBIMya5czjMJDeRWSBQSD71WVeB3ghyp3yqMn2-f9HbPyH434vEJBDrxCaGelS5g&amp;__tn__=*NK-R">#Europe</a></span> <span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><a class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz xkrqix3 x1sur9pj x1fey0fg x1s688f" tabindex="0" role="link" href="https://web.facebook.com/hashtag/technologie?__eep__=6&amp;__cft__[0]=AZYgp_QY4QsEt6vDnDymIwa8PU10pdeRI-TpF4Spa09NnM4Q5e6dc4ZW8WCdM13WaHcsajHRB-q9z8322b-toaxeNd_RGwfPDp1MxruSeqVHj4AkOzkUXM304oCC0hNZ1XikBIMya5czjMJDeRWSBQSD71WVeB3ghyp3yqMn2-f9HbPyH434vEJBDrxCaGelS5g&amp;__tn__=*NK-R">#Technologie</a></span></div>
+</div>
+    [3] => 3
+    [4] => 11
+    [5] => 
+    [6] => 2025-12-19 13:04:41
+    [7] => en_attente
+)
+
+[19-Dec-2025 13:04:41 Europe/Paris] SUCCÈS: Article créé avec ID: 7, Statut: en_attente, Date programmée: , Date réelle: 2025-12-19 13:04:41
+[19-Dec-2025 13:05:06 Europe/Paris] === ACTION DÉTECTÉE: MODIFIER ARTICLE ===
+[19-Dec-2025 13:05:06 Europe/Paris] === DONNÉES DU FORMULAIRE ===
+[19-Dec-2025 13:05:06 Europe/Paris] Action: modifier
+[19-Dec-2025 13:05:06 Europe/Paris] Action Type: programmer
+[19-Dec-2025 13:05:06 Europe/Paris] Titre: Un Ministre IA en Albanie : Révolution ou Dérive ?
+[19-Dec-2025 13:05:06 Europe/Paris] Description: L'Albanie a nommé une Intelligence Artificielle (Diella) à un poste ministériel pour surveiller les marchés publics. Cette décision audacieuse soulève des questions fondamentales sur l'éthique, la responsabilité et la souveraineté numérique
+[19-Dec-2025 13:05:06 Europe/Paris] Contenu (premiers 100 caractères): <div class="xdj266r x14z9mp xat24cr x1lziwak x1vvkbs x126k92a">&nbsp;</div>
+<div class="x14z9mp xat
+[19-Dec-2025 13:05:06 Europe/Paris] Catégorie ID: 3
+[19-Dec-2025 13:05:06 Europe/Paris] Date publication: 2025-12-19
+[19-Dec-2025 13:05:06 Europe/Paris] Heure publication: 15:04
+[19-Dec-2025 13:05:06 Europe/Paris] Article ID: 7
+[19-Dec-2025 13:05:06 Europe/Paris] === VÉRIFICATION DE LA TABLE ARTICLES ===
+[19-Dec-2025 13:05:06 Europe/Paris] Colonnes disponibles: id, titre, description, contenu, categorie, id_redacteur, date_creation, date_publication_programmee, date_publication_reelle, statut, categorie_id, date_modification, valide, nb_vues, epingle, modifie_apres_rejet
+[19-Dec-2025 13:05:06 Europe/Paris] Mode: PUBLICATION PROGRAMMÉE - Date: 2025-12-19 15:04:00, Statut: programme, Date réelle: 2025-12-19 15:04:00
+[19-Dec-2025 13:05:06 Europe/Paris] === MODIFICATION D'ARTICLE EXISTANT ===
+[19-Dec-2025 13:05:06 Europe/Paris] Article existant: ID=7, Statut=en_attente, Validé=, Date réelle=2025-12-19 13:04:41
+[19-Dec-2025 13:05:06 Europe/Paris] Modification: Nouveau statut=programme (programmé)
+[19-Dec-2025 13:05:06 Europe/Paris] SQL de mise à jour: UPDATE articles SET titre = ?, description = ?, contenu = ?, categorie_id = ?, date_modification = NOW(), date_publication_programmee = ?, date_publication_reelle = ?, statut = ? , valide = 'en_attente' WHERE id = ? AND id_redacteur = ?
+[19-Dec-2025 13:05:06 Europe/Paris] Params de mise à jour: Statut=programme, DateProg=2025-12-19 15:04:00, DateReelle=2025-12-19 15:04:00, Valide=en_attente
+[19-Dec-2025 13:05:06 Europe/Paris] Lignes affectées par la mise à jour: 1
+[19-Dec-2025 13:05:06 Europe/Paris] SUCCÈS: Article modifié avec ID: 7, Nouveau statut: programme, Date programmée: 2025-12-19 15:04:00, Date réelle: 2025-12-19 15:04:00, Valide: en_attente
+[19-Dec-2025 19:08:22 Asia/Kolkata] PHP Notice:  Undefined index: HTTP_USER_AGENT in /home/ghostroar/public_html/categorie_detail.php on line 100
+[19-Dec-2025 19:11:00 Asia/Kolkata] PHP Notice:  Undefined index: HTTP_USER_AGENT in /home/ghostroar/public_html/categorie_detail.php on line 100
+[19-Dec-2025 21:12:31 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/ghostroar/public_html/categorie_detail.php on line 829

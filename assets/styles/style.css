@@ -1,0 +1,152 @@
+*{
+    margin: 0;
+    padding: 0;
+    background: #011C15;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background: #011C15;
+}
+
+/* Header  */
+/* Header  */
+
+/* main  */
+
+section.presentation{
+    margin-top: 160px;
+}
+
+section.presentation .mot h1{
+    color: #fff;
+    display: block;
+    font-size: 60px;
+    font-weight: lighter;
+}
+
+section.presentation .mot h1.important{
+    color: #0EA603;
+    font-weight: normal;
+}
+
+section.description{
+    margin-top: 120px;
+}
+
+section.description h3{
+    font-size: 30px;
+    color: #0EA603;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+section.description p{
+    color: #fff;
+    font-size: 35px;
+    line-height: 1.5;
+}
+
+section.description .group{
+    display: flex;
+    margin-left: 160px;
+}
+
+section.description .group p{
+    font-size: 30px;
+    margin-left: 20px;
+}
+
+section.description .group svg{
+    width: 30px;
+    height: 30px;
+    margin-top: 10px;
+}
+
+section.description .call-to-action{
+    display: flex;
+    margin-top: 90px;
+    margin-bottom: 90px;
+}
+
+section.description .call-to-action a{
+    border: none;
+    width: 200px;
+    height: 50px;
+    transition: 0.3s;
+    color: #0EA603;
+    font-weight: bold;
+    text-align: center;
+    background: #fff;
+    border-radius: 70px;
+    box-shadow: 0 3px 15px #00C201;
+}
+
+section.description .call-to-action a{
+    padding-top: 12.5px;
+    text-decoration: none;
+}
+
+section.description .call-to-action a.itin{
+    margin-right: 30px;
+}
+
+section.description .call-to-action a:hover{
+    height: 54px;
+    width: 216px;
+    padding-top: 16.5px;
+}
+
+section.tableau{
+    padding: 0px 10px;
+    margin-bottom: 70px;
+}
+
+section.tableau h1.important{
+    font-size: 60px;
+    color: #0EA603;
+    font-weight: normal;
+    margin-bottom: 70px;
+}
+
+section.tableau .row{
+    padding: 0px 30px;
+}
+
+section.tableau .card{
+    color: #fff;
+    font-size: 12px;
+    transition: 0.5s;
+    padding: 18px 9px;
+    margin-bottom: 70px;
+    font-weight: normal;
+    border-radius: 15px;
+    background: #011C15;
+    letter-spacing: 0.12rem;
+    border: 3px solid #00C201;
+}
+
+section.tableau .card:hover{
+    box-shadow: 0 0 12px 0.7px #fff;
+    transform: scale(1.021);
+}
+
+section.tableau .card h5.card-title{
+    font-size: 20px;
+    margin-top: 21px;
+    margin-left: 30px;
+    font-weight: bolder;
+    letter-spacing: 0.15rem;
+    text-transform: uppercase;
+}
+
+section.tableau img{
+    width: 76px;
+    height: 69px;
+    object-fit: cover;
+    object-position: 1px 0px;
+    border-radius: 50%;
+}
+
+/* main  */
